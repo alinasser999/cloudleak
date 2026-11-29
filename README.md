@@ -1,5 +1,7 @@
 # CloudLeak
 
+[![CI](https://github.com/alinasser999/cloudleak/actions/workflows/ci.yml/badge.svg)](https://github.com/alinasser999/cloudleak/actions/workflows/ci.yml)
+
 Find AWS waste and get **Terraform-ready** fixes — not another Cost Explorer clone.
 For every finding: estimated savings, confidence score, risk score, explanation, Terraform
 remediation, and manual steps.
